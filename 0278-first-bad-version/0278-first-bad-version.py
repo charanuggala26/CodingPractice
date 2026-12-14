@@ -6,9 +6,8 @@ class Solution:
         low,high = 1,n
         while(low <= high):
             mid = low +( high-low)//2
-            if isBadVersion(mid)==True and isBadVersion(mid-1)==False:
-                return mid
-            elif isBadVersion(mid)==False:
-                low=mid+1
-            else:
+            if isBadVersion(mid):
                 high=mid-1
+            else:
+                low=mid+1
+        return low

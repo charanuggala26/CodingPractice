@@ -95,6 +95,7 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/charanuggala26/CodingPractice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/charanuggala26/CodingPractice/tree/master/0278-first-bad-version) |
 ## Quicksort
 |  |
 | ------- |
@@ -109,4 +110,8 @@
 | [0011-container-with-most-water](https://github.com/charanuggala26/CodingPractice/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/charanuggala26/CodingPractice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0680-valid-palindrome-ii](https://github.com/charanuggala26/CodingPractice/tree/master/0680-valid-palindrome-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/charanuggala26/CodingPractice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->

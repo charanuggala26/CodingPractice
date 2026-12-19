@@ -23,6 +23,7 @@
 | [0414-third-maximum-number](https://github.com/charanuggala26/CodingPractice/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/charanuggala26/CodingPractice/tree/master/0485-max-consecutive-ones) |
 | [0724-find-pivot-index](https://github.com/charanuggala26/CodingPractice/tree/master/0724-find-pivot-index) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/charanuggala26/CodingPractice/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0905-sort-array-by-parity](https://github.com/charanuggala26/CodingPractice/tree/master/0905-sort-array-by-parity) |
 | [1480-running-sum-of-1d-array](https://github.com/charanuggala26/CodingPractice/tree/master/1480-running-sum-of-1d-array) |
 ## Prefix Sum
@@ -98,6 +99,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/charanuggala26/CodingPractice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/charanuggala26/CodingPractice/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/charanuggala26/CodingPractice/tree/master/0374-guess-number-higher-or-lower) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/charanuggala26/CodingPractice/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Quicksort
 |  |
 | ------- |

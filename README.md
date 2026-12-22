@@ -29,6 +29,7 @@
 | [0744-find-smallest-letter-greater-than-target](https://github.com/charanuggala26/CodingPractice/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/charanuggala26/CodingPractice/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0905-sort-array-by-parity](https://github.com/charanuggala26/CodingPractice/tree/master/0905-sort-array-by-parity) |
+| [1441-build-an-array-with-stack-operations](https://github.com/charanuggala26/CodingPractice/tree/master/1441-build-an-array-with-stack-operations) |
 | [1480-running-sum-of-1d-array](https://github.com/charanuggala26/CodingPractice/tree/master/1480-running-sum-of-1d-array) |
 ## Prefix Sum
 |  |
@@ -93,6 +94,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/charanuggala26/CodingPractice/tree/master/0054-spiral-matrix) |
+| [1441-build-an-array-with-stack-operations](https://github.com/charanuggala26/CodingPractice/tree/master/1441-build-an-array-with-stack-operations) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -131,4 +133,8 @@
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/charanuggala26/CodingPractice/tree/master/0852-peak-index-in-a-mountain-array) |
+## Stack
+|  |
+| ------- |
+| [1441-build-an-array-with-stack-operations](https://github.com/charanuggala26/CodingPractice/tree/master/1441-build-an-array-with-stack-operations) |
 <!---LeetCode Topics End-->
